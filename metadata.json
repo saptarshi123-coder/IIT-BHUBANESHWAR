@@ -1,0 +1,6 @@
+{
+  "name": "Grievance Desk",
+  "description": "Multilingual public-service grievance filing, AI routing, and officer resolution platform with transparent audit logging and offline-first sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
